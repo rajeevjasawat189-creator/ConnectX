@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
-  "requestFramePermissions": [],
+  "name": "ConnectX",
+  "description": "A next-generation social networking platform combining posts, 24-hour stories, disappearing snaps, short-form reels, real-time messaging, live streams, and real-time profile picture view tracking.",
+  "requestFramePermissions": ["camera", "microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

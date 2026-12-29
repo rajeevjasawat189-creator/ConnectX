@@ -1,0 +1,734 @@
+{
+  "users": [
+    {
+      "id": "usr_alex",
+      "username": "alexrivera",
+      "displayName": "Alex Rivera",
+      "email": "alex@connectx.app",
+      "phone": "+14155550101",
+      "emailVerified": true,
+      "phoneVerified": true,
+      "passwordHash": "649b0f091758f09f5ad24713d64ab0349cc5815119993996a137e9cb7c4bf7796f0b0fcd546acd6102b0b29e9bbe2928ca71160c7f9855b51e5247376636ee42",
+      "passwordSalt": "308b4a026ad4adf5673ab2282c9bd4d2",
+      "bio": "Product designer & photographer. Building visual stories and community tools on ConnectX.",
+      "website": "https://connectx.app",
+      "avatarUrl": "",
+      "avatarColor": "#2563EB",
+      "coverUrl": "/src/assets/images/connectx_cover_light_1798537556315.jpg",
+      "isPrivate": false,
+      "isVerified": true,
+      "role": "admin",
+      "trackProfileViews": true,
+      "notifyProfileViews": true,
+      "profileViewCooldownMinutes": 30,
+      "messagePrivacy": "everyone",
+      "storyPrivacy": "everyone",
+      "twoFactorEnabled": false,
+      "blockedIds": [],
+      "mutedIds": [],
+      "restrictedIds": [],
+      "followerIds": [
+        "usr_maya",
+        "usr_liam",
+        "usr_sofia",
+        "usr_noah"
+      ],
+      "followingIds": [
+        "usr_maya",
+        "usr_liam",
+        "usr_sofia"
+      ],
+      "savedPostIds": [
+        "pst_tokyo"
+      ],
+      "savedReelIds": [
+        "rel_alpine"
+      ],
+      "collections": [
+        {
+          "id": "col_inspo",
+          "name": "Visual Inspo",
+          "postIds": [
+            "pst_tokyo"
+          ]
+        }
+      ],
+      "language": "en",
+      "suspended": false,
+      "createdAt": "2026-09-30T09:52:59.537Z"
+    },
+    {
+      "id": "usr_maya",
+      "username": "mayalin",
+      "displayName": "Maya Lin",
+      "email": "maya@connectx.app",
+      "phone": "+14155550102",
+      "emailVerified": true,
+      "phoneVerified": true,
+      "passwordHash": "649b0f091758f09f5ad24713d64ab0349cc5815119993996a137e9cb7c4bf7796f0b0fcd546acd6102b0b29e9bbe2928ca71160c7f9855b51e5247376636ee42",
+      "passwordSalt": "308b4a026ad4adf5673ab2282c9bd4d2",
+      "bio": "Street & travel photography. Chasing twilight reflections between Tokyo and Lisbon.",
+      "website": "https://mayalin.studio",
+      "avatarUrl": "/src/assets/images/connectx_post_tokyo_1798537554882.jpg",
+      "avatarColor": "#0EA5E9",
+      "coverUrl": "/src/assets/images/connectx_post_coast_1798537556852.jpg",
+      "isPrivate": false,
+      "isVerified": true,
+      "role": "user",
+      "trackProfileViews": true,
+      "notifyProfileViews": true,
+      "profileViewCooldownMinutes": 15,
+      "messagePrivacy": "everyone",
+      "storyPrivacy": "everyone",
+      "twoFactorEnabled": false,
+      "blockedIds": [],
+      "mutedIds": [],
+      "restrictedIds": [],
+      "followerIds": [
+        "usr_alex",
+        "usr_liam",
+        "usr_sofia",
+        "usr_noah"
+      ],
+      "followingIds": [
+        "usr_alex",
+        "usr_sofia",
+        "usr_noah"
+      ],
+      "savedPostIds": [
+        "pst_coast"
+      ],
+      "savedReelIds": [
+        "rel_urban"
+      ],
+      "collections": [
+        {
+          "id": "col_travel",
+          "name": "Trips",
+          "postIds": [
+            "pst_coast"
+          ]
+        }
+      ],
+      "language": "en",
+      "suspended": false,
+      "createdAt": "2026-10-18T09:52:59.537Z"
+    },
+    {
+      "id": "usr_liam",
+      "username": "liamc",
+      "displayName": "Liam Carter",
+      "email": "liam@connectx.app",
+      "phone": "+14155550103",
+      "emailVerified": true,
+      "phoneVerified": false,
+      "passwordHash": "649b0f091758f09f5ad24713d64ab0349cc5815119993996a137e9cb7c4bf7796f0b0fcd546acd6102b0b29e9bbe2928ca71160c7f9855b51e5247376636ee42",
+      "passwordSalt": "308b4a026ad4adf5673ab2282c9bd4d2",
+      "bio": "Skate films, concrete architecture, and dusk edits.",
+      "website": "https://liamcarter.film",
+      "avatarUrl": "/src/assets/images/connectx_reel_urban_1798537556195.jpg",
+      "avatarColor": "#4F46E5",
+      "coverUrl": "/src/assets/images/connectx_cover_light_1798537556315.jpg",
+      "isPrivate": false,
+      "isVerified": false,
+      "role": "user",
+      "trackProfileViews": true,
+      "notifyProfileViews": true,
+      "profileViewCooldownMinutes": 60,
+      "messagePrivacy": "everyone",
+      "storyPrivacy": "everyone",
+      "twoFactorEnabled": false,
+      "blockedIds": [],
+      "mutedIds": [],
+      "restrictedIds": [],
+      "followerIds": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "followingIds": [
+        "usr_alex",
+        "usr_maya",
+        "usr_noah"
+      ],
+      "savedPostIds": [],
+      "savedReelIds": [],
+      "collections": [],
+      "language": "en",
+      "suspended": false,
+      "createdAt": "2026-10-30T09:52:59.537Z"
+    },
+    {
+      "id": "usr_sofia",
+      "username": "sofiapark",
+      "displayName": "Sofia Park",
+      "email": "sofia@connectx.app",
+      "phone": "+14155550104",
+      "emailVerified": true,
+      "phoneVerified": true,
+      "passwordHash": "649b0f091758f09f5ad24713d64ab0349cc5815119993996a137e9cb7c4bf7796f0b0fcd546acd6102b0b29e9bbe2928ca71160c7f9855b51e5247376636ee42",
+      "passwordSalt": "308b4a026ad4adf5673ab2282c9bd4d2",
+      "bio": "Industrial designer & analog film collector. Morning light enthusiast.",
+      "website": "",
+      "avatarUrl": "/src/assets/images/connectx_post_studio_1798537555220.jpg",
+      "avatarColor": "#0D9488",
+      "coverUrl": "/src/assets/images/connectx_post_studio_1798537555220.jpg",
+      "isPrivate": false,
+      "isVerified": true,
+      "role": "user",
+      "trackProfileViews": true,
+      "notifyProfileViews": true,
+      "profileViewCooldownMinutes": 30,
+      "messagePrivacy": "followers",
+      "storyPrivacy": "everyone",
+      "twoFactorEnabled": false,
+      "blockedIds": [],
+      "mutedIds": [],
+      "restrictedIds": [],
+      "followerIds": [
+        "usr_alex",
+        "usr_maya",
+        "usr_noah"
+      ],
+      "followingIds": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "savedPostIds": [
+        "pst_studio"
+      ],
+      "savedReelIds": [],
+      "collections": [],
+      "language": "en",
+      "suspended": false,
+      "createdAt": "2026-11-14T09:52:59.537Z"
+    },
+    {
+      "id": "usr_noah",
+      "username": "noahb",
+      "displayName": "Noah Bennett",
+      "email": "noah@connectx.app",
+      "phone": "+14155550105",
+      "emailVerified": true,
+      "phoneVerified": false,
+      "passwordHash": "649b0f091758f09f5ad24713d64ab0349cc5815119993996a137e9cb7c4bf7796f0b0fcd546acd6102b0b29e9bbe2928ca71160c7f9855b51e5247376636ee42",
+      "passwordSalt": "308b4a026ad4adf5673ab2282c9bd4d2",
+      "bio": "Alpine trails, early alarms, and wide horizons.",
+      "website": "",
+      "avatarUrl": "/src/assets/images/connectx_reel_alpine_1798537557198.jpg",
+      "avatarColor": "#E11D48",
+      "coverUrl": "/src/assets/images/connectx_reel_alpine_1798537557198.jpg",
+      "isPrivate": false,
+      "isVerified": false,
+      "role": "user",
+      "trackProfileViews": true,
+      "notifyProfileViews": true,
+      "profileViewCooldownMinutes": 30,
+      "messagePrivacy": "everyone",
+      "storyPrivacy": "everyone",
+      "twoFactorEnabled": false,
+      "blockedIds": [],
+      "mutedIds": [],
+      "restrictedIds": [],
+      "followerIds": [
+        "usr_maya",
+        "usr_liam"
+      ],
+      "followingIds": [
+        "usr_alex",
+        "usr_maya",
+        "usr_sofia"
+      ],
+      "savedPostIds": [],
+      "savedReelIds": [],
+      "collections": [],
+      "language": "en",
+      "suspended": false,
+      "createdAt": "2026-12-01T09:52:59.537Z"
+    }
+  ],
+  "sessions": [
+    {
+      "tokenHash": "4a42892cc8baca7a7ee59f912edc31cee947731fe3ca5711e1b6086e6e58c97a",
+      "userId": "usr_alex",
+      "createdAt": "2026-12-29T09:53:03.178Z",
+      "expiresAt": "2027-01-28T09:53:03.178Z"
+    },
+    {
+      "tokenHash": "255c24ca33debed002af6e5f4f2dced1f5a85c54d0f1d329b7be96da2f438179",
+      "userId": "usr_maya",
+      "createdAt": "2026-12-29T09:53:03.232Z",
+      "expiresAt": "2027-01-28T09:53:03.232Z"
+    }
+  ],
+  "otps": [],
+  "posts": [
+    {
+      "id": "pst_tokyo",
+      "authorId": "usr_maya",
+      "caption": "Rain just cleared out in Yanaka. Warm lanterns hitting wet asphalt never get old. #tokyo #streetphotography #twilight #connectx",
+      "mediaUrl": "/src/assets/images/connectx_post_tokyo_1798537554882.jpg",
+      "mediaType": "image",
+      "filter": "none",
+      "hashtags": [
+        "tokyo",
+        "streetphotography",
+        "twilight",
+        "connectx"
+      ],
+      "taggedUserIds": [
+        "usr_alex"
+      ],
+      "location": "Tokyo, Japan",
+      "likes": [
+        "usr_alex",
+        "usr_liam",
+        "usr_sofia",
+        "usr_noah"
+      ],
+      "comments": [
+        {
+          "id": "cmt_1",
+          "authorId": "usr_alex",
+          "text": "The reflections on the cobblestones are razor sharp.",
+          "createdAt": "2026-12-29T07:52:59.537Z"
+        },
+        {
+          "id": "cmt_2",
+          "authorId": "usr_sofia",
+          "text": "What lens did you bring for this walk?",
+          "createdAt": "2026-12-29T08:52:59.537Z"
+        }
+      ],
+      "sharesCount": 14,
+      "isTrending": true,
+      "createdAt": "2026-12-29T06:52:59.537Z"
+    },
+    {
+      "id": "pst_coast",
+      "authorId": "usr_alex",
+      "caption": "Golden hour from the upper cliff terrace before the boats head in. Taking a quiet weekend offline. #coast #goldenhour #travel",
+      "mediaUrl": "/src/assets/images/connectx_post_coast_1798537556852.jpg",
+      "mediaType": "image",
+      "filter": "none",
+      "hashtags": [
+        "coast",
+        "goldenhour",
+        "travel"
+      ],
+      "taggedUserIds": [
+        "usr_maya"
+      ],
+      "location": "Santorini, Greece",
+      "likes": [
+        "usr_maya",
+        "usr_sofia",
+        "usr_noah"
+      ],
+      "comments": [
+        {
+          "id": "cmt_3",
+          "authorId": "usr_maya",
+          "text": "Saving this spot for next summer!",
+          "createdAt": "2026-12-29T04:52:59.537Z"
+        }
+      ],
+      "sharesCount": 9,
+      "isTrending": true,
+      "createdAt": "2026-12-29T01:52:59.537Z"
+    },
+    {
+      "id": "pst_studio",
+      "authorId": "usr_sofia",
+      "caption": "Morning light across the desk before diving into product sketches. Analog camera always stays within reach. #studio #design #minimalism",
+      "mediaUrl": "/src/assets/images/connectx_post_studio_1798537555220.jpg",
+      "mediaType": "image",
+      "filter": "none",
+      "hashtags": [
+        "studio",
+        "design",
+        "minimalism"
+      ],
+      "taggedUserIds": [],
+      "location": "Copenhagen",
+      "likes": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "comments": [],
+      "sharesCount": 6,
+      "isTrending": false,
+      "createdAt": "2026-12-28T11:52:59.537Z"
+    }
+  ],
+  "reels": [
+    {
+      "id": "rel_urban",
+      "authorId": "usr_liam",
+      "caption": "Last run at the south plaza right before the lights flipped on. #skate #dusk #reels #city",
+      "mediaUrl": "/src/assets/images/connectx_reel_urban_1798537556195.jpg",
+      "mediaType": "image",
+      "filter": "none",
+      "audioTrack": "Golden Concrete · Instrumental Loop",
+      "hashtags": [
+        "skate",
+        "dusk",
+        "reels",
+        "city"
+      ],
+      "likes": [
+        "usr_alex",
+        "usr_maya",
+        "usr_noah"
+      ],
+      "comments": [
+        {
+          "id": "rcmt_1",
+          "authorId": "usr_alex",
+          "text": "That skyline silhouette is Unreal.",
+          "createdAt": "2026-12-29T08:52:59.537Z"
+        }
+      ],
+      "viewsCount": 4820,
+      "sharesCount": 38,
+      "createdAt": "2026-12-29T03:52:59.537Z"
+    },
+    {
+      "id": "rel_alpine",
+      "authorId": "usr_noah",
+      "caption": "4:30 AM wake-up was worth every step for this cloud line. #alpine #hiking #sunrise #nature",
+      "mediaUrl": "/src/assets/images/connectx_reel_alpine_1798537557198.jpg",
+      "mediaType": "image",
+      "filter": "none",
+      "audioTrack": "Morning Ridge · Ambient Synth",
+      "hashtags": [
+        "alpine",
+        "hiking",
+        "sunrise",
+        "nature"
+      ],
+      "likes": [
+        "usr_alex",
+        "usr_maya",
+        "usr_sofia",
+        "usr_liam"
+      ],
+      "comments": [],
+      "viewsCount": 9140,
+      "sharesCount": 72,
+      "createdAt": "2026-12-28T19:52:59.537Z"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sty_maya",
+      "authorId": "usr_maya",
+      "mediaUrl": "/src/assets/images/connectx_post_tokyo_1798537554882.jpg",
+      "mediaType": "image",
+      "overlayText": "Midnight walk in Yanaka",
+      "sticker": "Tokyo · 22°C",
+      "filter": "none",
+      "privacy": "everyone",
+      "viewerIds": [
+        "usr_alex",
+        "usr_sofia"
+      ],
+      "reactions": [
+        {
+          "userId": "usr_alex",
+          "emoji": "🔥",
+          "createdAt": "2026-12-29T07:52:59.537Z"
+        }
+      ],
+      "replies": [],
+      "createdAt": "2026-12-29T05:52:59.537Z",
+      "expiresAt": "2026-12-30T05:52:59.537Z"
+    },
+    {
+      "id": "sty_liam",
+      "authorId": "usr_liam",
+      "mediaUrl": "/src/assets/images/connectx_reel_urban_1798537556195.jpg",
+      "mediaType": "image",
+      "overlayText": "South plaza golden hour",
+      "sticker": "Live edit soon",
+      "filter": "warm",
+      "privacy": "everyone",
+      "viewerIds": [
+        "usr_alex"
+      ],
+      "reactions": [],
+      "replies": [],
+      "createdAt": "2026-12-29T06:52:59.537Z",
+      "expiresAt": "2026-12-30T06:52:59.537Z"
+    },
+    {
+      "id": "sty_noah",
+      "authorId": "usr_noah",
+      "mediaUrl": "/src/assets/images/connectx_reel_alpine_1798537557198.jpg",
+      "mediaType": "image",
+      "overlayText": "Above the clouds today",
+      "sticker": "3,120m",
+      "filter": "none",
+      "privacy": "everyone",
+      "viewerIds": [],
+      "reactions": [],
+      "replies": [],
+      "createdAt": "2026-12-29T08:52:59.537Z",
+      "expiresAt": "2026-12-30T08:52:59.537Z"
+    }
+  ],
+  "snaps": [
+    {
+      "id": "snp_1",
+      "senderId": "usr_maya",
+      "recipientId": "usr_alex",
+      "mediaUrl": "/src/assets/images/connectx_post_coast_1798537556852.jpg",
+      "mediaType": "image",
+      "filter": "warm",
+      "caption": "Wish you were seeing this view live!",
+      "durationSec": 6,
+      "createdAt": "2026-12-29T09:27:59.537Z"
+    }
+  ],
+  "streaks": [
+    {
+      "pairKey": "usr_alex::usr_maya",
+      "userA": "usr_alex",
+      "userB": "usr_maya",
+      "count": 14,
+      "lastSnapAt": "2026-12-29T09:27:59.537Z"
+    },
+    {
+      "pairKey": "usr_alex::usr_liam",
+      "userA": "usr_alex",
+      "userB": "usr_liam",
+      "count": 6,
+      "lastSnapAt": "2026-12-28T19:52:59.537Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "cnv_alex_maya",
+      "isGroup": false,
+      "participantIds": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "disappearingSec": 0,
+      "createdAt": "2026-12-24T09:52:59.537Z",
+      "updatedAt": "2026-12-29T09:34:59.537Z"
+    },
+    {
+      "id": "cnv_creators",
+      "isGroup": true,
+      "name": "Weekend Shoot Crew",
+      "participantIds": [
+        "usr_alex",
+        "usr_maya",
+        "usr_liam",
+        "usr_sofia"
+      ],
+      "disappearingSec": 0,
+      "createdAt": "2026-12-25T09:52:59.537Z",
+      "updatedAt": "2026-12-29T09:10:59.537Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "conversationId": "cnv_alex_maya",
+      "senderId": "usr_maya",
+      "text": "Hey Alex! Loved the golden hour cliff frame you posted earlier.",
+      "reactions": [
+        {
+          "userId": "usr_alex",
+          "emoji": "🙏"
+        }
+      ],
+      "deliveredTo": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "seenBy": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "createdAt": "2026-12-29T08:57:59.537Z"
+    },
+    {
+      "id": "msg_2",
+      "conversationId": "cnv_alex_maya",
+      "senderId": "usr_alex",
+      "text": "Thanks Maya! Your rain reflections in Tokyo are next level. Ready for Saturday shoot?",
+      "reactions": [],
+      "deliveredTo": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "seenBy": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "createdAt": "2026-12-29T09:22:59.537Z"
+    },
+    {
+      "id": "msg_3",
+      "conversationId": "cnv_alex_maya",
+      "senderId": "usr_maya",
+      "text": "Definitely — bringing the 35mm and sending the location pin in a bit.",
+      "reactions": [],
+      "deliveredTo": [
+        "usr_alex",
+        "usr_maya"
+      ],
+      "seenBy": [
+        "usr_maya"
+      ],
+      "createdAt": "2026-12-29T09:34:59.537Z"
+    },
+    {
+      "id": "msg_4",
+      "conversationId": "cnv_creators",
+      "senderId": "usr_liam",
+      "text": "Plaza lighting peaks around 6:40 PM this week.",
+      "reactions": [
+        {
+          "userId": "usr_sofia",
+          "emoji": "👍"
+        }
+      ],
+      "deliveredTo": [
+        "usr_alex",
+        "usr_maya",
+        "usr_liam",
+        "usr_sofia"
+      ],
+      "seenBy": [
+        "usr_alex",
+        "usr_liam"
+      ],
+      "createdAt": "2026-12-29T09:10:59.537Z"
+    }
+  ],
+  "profilePictureViews": [
+    {
+      "id": "ppv_1",
+      "ownerId": "usr_alex",
+      "viewerId": "usr_maya",
+      "viewedAt": "2026-12-29T09:40:59.537Z"
+    },
+    {
+      "id": "ppv_2",
+      "ownerId": "usr_alex",
+      "viewerId": "usr_sofia",
+      "viewedAt": "2026-12-29T08:37:59.537Z"
+    },
+    {
+      "id": "ppv_3",
+      "ownerId": "usr_alex",
+      "viewerId": "usr_liam",
+      "viewedAt": "2026-12-29T05:52:59.537Z"
+    },
+    {
+      "id": "ppv_4",
+      "ownerId": "usr_maya",
+      "viewerId": "usr_alex",
+      "viewedAt": "2026-12-29T07:52:59.537Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_1",
+      "recipientId": "usr_alex",
+      "actorId": "usr_maya",
+      "type": "profile_view",
+      "targetId": "usr_alex",
+      "text": "Maya Lin viewed your profile picture.",
+      "read": false,
+      "createdAt": "2026-12-29T09:40:59.537Z"
+    },
+    {
+      "id": "ntf_2",
+      "recipientId": "usr_alex",
+      "actorId": "usr_maya",
+      "type": "snap",
+      "targetId": "snp_1",
+      "text": "Maya Lin sent you a disappearing snap.",
+      "read": false,
+      "createdAt": "2026-12-29T09:27:59.537Z"
+    },
+    {
+      "id": "ntf_3",
+      "recipientId": "usr_alex",
+      "actorId": "usr_sofia",
+      "type": "profile_view",
+      "targetId": "usr_alex",
+      "text": "Sofia Park viewed your profile picture.",
+      "read": true,
+      "createdAt": "2026-12-29T08:37:59.537Z"
+    },
+    {
+      "id": "ntf_4",
+      "recipientId": "usr_alex",
+      "actorId": "usr_maya",
+      "type": "comment",
+      "targetId": "pst_coast",
+      "text": "Maya Lin commented on your post.",
+      "read": true,
+      "createdAt": "2026-12-29T04:52:59.537Z"
+    }
+  ],
+  "liveStreams": [
+    {
+      "id": "liv_studio",
+      "hostId": "usr_sofia",
+      "title": "Editing Analog Film Scans Live",
+      "category": "Photography",
+      "isActive": true,
+      "viewerIds": [
+        "usr_maya"
+      ],
+      "coverUrl": "/src/assets/images/connectx_post_studio_1798537555220.jpg",
+      "chat": [
+        {
+          "id": "lcht_1",
+          "userId": "usr_maya",
+          "username": "mayalin",
+          "text": "Love the warm shadow contrast on that frame!",
+          "createdAt": "2026-12-29T09:44:59.537Z"
+        }
+      ],
+      "startedAt": "2026-12-29T09:32:59.537Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rpt_demo",
+      "reporterId": "usr_noah",
+      "targetType": "post",
+      "targetId": "pst_studio",
+      "reason": "Sample review request (demo moderation queue item)",
+      "status": "open",
+      "createdAt": "2026-12-28T21:52:59.537Z"
+    }
+  ],
+  "verificationRequests": [
+    {
+      "id": "vrf_liam",
+      "userId": "usr_liam",
+      "category": "Creator / Filmmaker",
+      "reason": "Publishing original skate and architecture short films weekly.",
+      "status": "pending",
+      "createdAt": "2026-12-28T15:52:59.537Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud_1",
+      "actorId": "usr_alex",
+      "actorName": "Alex Rivera",
+      "action": "Platform initialized",
+      "detail": "ConnectX seed workspace ready with moderation and privacy rules.",
+      "createdAt": "2026-12-28T09:52:59.537Z"
+    }
+  ]
+}
